@@ -35,3 +35,4 @@ Any request such as "update my portfolio", "sync my resume", "I updated LinkedIn
 |---|---|---|
 | 2026-12-06 | Resume (`resume - 2026 (4).pdf`) + LinkedIn | Folder created. Resume already matched `site.ts`. Resume PDF added to the site. |
 | 2026-12-06 | GitHub (public repos) + project tech | Added 20 skills used in projects/jobs/resume but missing from Tech Stack (e.g. FastAPI, Firebase, Neo4j, Razorpay, React Native, Tailwind CSS, Linux, Postman, Mocha & Chai). Added projects RAG Engine (featured), Spectre, Serverless Image Resizer, Kousty.pe. Linked Dental Classification, Seminar Hall and Semaphore to their repos; Semaphore now mentions React (Vite) and Sendinblue. Nothing removed. Skipped: crispy-adventure (Express starter), Kous.Tube (video downloader), Lawsuits/temfile (empty repos). |
+| 2026-12-06 | Kousthub's request | Removed the Spectre project. Kous.Tube stays off the portfolio. Keep both out of future updates. |

@@ -245,15 +245,6 @@ export const siteConfig = {
       featured: false,
     },
     {
-      title: "Spectre",
-      meta: "Netflix-style browser for your own videos",
-      description:
-        "Next.js 15 app that finds videos in folders on disk and shows them in a Netflix-style grid with hover previews. Videos stream with seeking (HTTP range requests) in a Vidstack player, and a password-protected admin page edits titles and other details. Paths are checked against the configured folders to block path traversal, and it runs in Docker.",
-      tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "Vidstack", "Docker"],
-      link: "https://github.com/Kousthubshetty/SPECTRE",
-      featured: false,
-    },
-    {
       title: "Serverless Image Resizer",
       meta: "Thumbnails made automatically on upload",
       description:
