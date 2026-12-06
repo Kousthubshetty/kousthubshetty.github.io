@@ -2,8 +2,22 @@
 
 import { Box, Flex, HStack, SimpleGrid, Text } from "@chakra-ui/react";
 import { useState, type ComponentType } from "react";
-import { FiBox, FiCheckSquare, FiCloud, FiCode, FiCpu, FiDatabase, FiGrid, FiLayers, FiServer, FiSmartphone, FiZap } from "react-icons/fi";
+import { FiBookOpen, FiBox, FiCheckSquare, FiCloud, FiCode, FiCpu, FiDatabase, FiGitBranch, FiGrid, FiHash, FiLayers, FiServer, FiShare2, FiSmartphone, FiZap } from "react-icons/fi";
 import {
+  SiBrevo,
+  SiChakraui,
+  SiFastapi,
+  SiFirebase,
+  SiGooglemaps,
+  SiHuggingface,
+  SiJira,
+  SiLinux,
+  SiMocha,
+  SiPostman,
+  SiPytest,
+  SiRazorpay,
+  SiTailwindcss,
+  SiVite,
   SiClaude,
   SiCplusplus,
   SiDart,
@@ -76,6 +90,26 @@ const icons: Record<string, [Icon, string]> = {
   BullMQ: [FiLayers, "#E53E3E"],
   ChromaDB: [FiDatabase, "#F6AD55"],
   "AWS (EC2, S3, Lambda)": [FiCloud, "#FF9900"],
+  "Data Structures & Algorithms": [FiHash, "#A0AEC0"],
+  "System Design": [FiGitBranch, "#A0AEC0"],
+  "React Native": [SiReact, "#61DAFB"],
+  "Tailwind CSS": [SiTailwindcss, "#06B6D4"],
+  "Chakra UI": [SiChakraui, "#319795"],
+  Vite: [SiVite, "#646CFF"],
+  FastAPI: [SiFastapi, "#009688"],
+  Firebase: [SiFirebase, "#FFCA28"],
+  Microservices: [FiShare2, "#A0AEC0"],
+  Razorpay: [SiRazorpay, "#3395FF"],
+  "Google Places API": [SiGooglemaps, "#4285F4"],
+  "Sendinblue (Brevo)": [SiBrevo, "#0B996E"],
+  "Mocha & Chai": [SiMocha, "#8D6748"],
+  Pytest: [SiPytest, "#0A9EDC"],
+  Neo4j: [FiShare2, "#4581C3"],
+  Linux: [SiLinux, "#FCC624"],
+  Postman: [SiPostman, "#FF6C37"],
+  Jira: [SiJira, "#2684FF"],
+  "RAG Pipelines": [FiBookOpen, "#7FD3C0"],
+  "Sentence Transformers": [SiHuggingface, "#FFD21E"],
 };
 
 const categoryIcons: Record<string, Icon> = {

@@ -56,6 +56,8 @@ export const siteConfig = {
       "Java",
       "C/C++",
       "TypeScript",
+      "Data Structures & Algorithms",
+      "System Design",
     ],
     "Frontend & Mobile": [
       "Flutter",
@@ -65,6 +67,10 @@ export const siteConfig = {
       "GetX",
       "Patrol",
       "Axios",
+      "React Native",
+      "Tailwind CSS",
+      "Chakra UI",
+      "Vite",
     ],
     "Backend & APIs": [
       "Node.js",
@@ -74,6 +80,14 @@ export const siteConfig = {
       "WebSockets",
       "BullMQ",
       "PHP",
+      "FastAPI",
+      "Firebase",
+      "Microservices",
+      "Razorpay",
+      "Google Places API",
+      "Sendinblue (Brevo)",
+      "Mocha & Chai",
+      "Pytest",
     ],
     "Databases & DevOps": [
       "MongoDB",
@@ -85,6 +99,10 @@ export const siteConfig = {
       "Docker",
       "AWS (EC2, S3, Lambda)",
       "Git/GitHub",
+      "Neo4j",
+      "Linux",
+      "Postman",
+      "Jira",
     ],
     "AI & ML": [
       "LangChain",
@@ -93,6 +111,8 @@ export const siteConfig = {
       "Deep Learning (VGG, Inception)",
       "Streamlit",
       "Keras",
+      "RAG Pipelines",
+      "Sentence Transformers",
     ],
   },
 
@@ -153,6 +173,15 @@ export const siteConfig = {
       featured: true,
     },
     {
+      title: "RAG Engine",
+      meta: "Ask questions over your own documents",
+      description:
+        "Retrieval-augmented generation API built with FastAPI, LangChain, ChromaDB and Claude. Each folder of text, Markdown or PDF files becomes its own searchable knowledge base, answers can stream live over Server-Sent Events, and it ships with rate limiting, a health check and a Docker Compose setup.",
+      tags: ["FastAPI", "LangChain", "ChromaDB", "Claude AI", "Sentence Transformers", "Docker", "Python"],
+      link: "https://github.com/Kousthubshetty/RAGEngine",
+      featured: true,
+    },
+    {
       title: "EV Trip Planner",
       meta: "15,000+ users · live EV station status",
       description:
@@ -183,9 +212,9 @@ export const siteConfig = {
       title: "Semaphore '23 Portal",
       meta: "Fest registrations · hosted on AWS EC2",
       description:
-        "MCA Fest registration portal hosted on AWS EC2 with FullPage.js, Node.js/Express, and SQLite.",
-      tags: ["Node.js", "AWS EC2", "Express", "SQLite"],
-      link: "https://github.com/Kousthubshetty",
+        "MCA Fest registration portal hosted on AWS EC2: a React (Vite) front end with full-page scrolling sections and animated backgrounds, and a Node.js/Express back end with SQLite, file uploads and Sendinblue confirmation emails.",
+      tags: ["Node.js", "AWS EC2", "Express", "SQLite", "React", "Vite", "Sendinblue"],
+      link: "https://github.com/Kousthubshetty/semaphore23",
       featured: false,
     },
     {
@@ -203,7 +232,7 @@ export const siteConfig = {
       description:
         "Machine learning model that classifies dental conditions (cavity, dead tooth, gingivitis, cold sores and healthy teeth) from photos, with a Streamlit interface for uploading an image and getting a quick analysis.",
       tags: ["CNN", "Keras", "Python", "Streamlit"],
-      link: "",
+      link: "https://github.com/Kousthubshetty/Dental-Classification",
       featured: false,
     },
     {
@@ -211,8 +240,35 @@ export const siteConfig = {
       meta: "Real-time availability · admin dashboard",
       description:
         "PHP website with a booking plugin for reserving the seminar hall by date and time, with real-time availability, automatic booking confirmations and an admin dashboard for managing bookings.",
-      tags: ["PHP", "CSS", "MySQL"],
-      link: "",
+      tags: ["PHP", "CSS", "MySQL", "JavaScript", "PHPMailer"],
+      link: "https://github.com/Kousthubshetty/SeminarHall-Booking-System",
+      featured: false,
+    },
+    {
+      title: "Spectre",
+      meta: "Netflix-style browser for your own videos",
+      description:
+        "Next.js 15 app that finds videos in folders on disk and shows them in a Netflix-style grid with hover previews. Videos stream with seeking (HTTP range requests) in a Vidstack player, and a password-protected admin page edits titles and other details. Paths are checked against the configured folders to block path traversal, and it runs in Docker.",
+      tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "Vidstack", "Docker"],
+      link: "https://github.com/Kousthubshetty/SPECTRE",
+      featured: false,
+    },
+    {
+      title: "Serverless Image Resizer",
+      meta: "Thumbnails made automatically on upload",
+      description:
+        "AWS Lambda function that runs whenever an image is uploaded to S3, resizes it into a thumbnail with Pillow and saves it back with caching headers. Size, quality and format come from a config file, and a shell script deploys new versions with the AWS CLI.",
+      tags: ["AWS Lambda", "S3", "Python", "Pillow", "boto3"],
+      link: "https://github.com/Kousthubshetty/profile-image-resizer",
+      featured: false,
+    },
+    {
+      title: "Kousty.pe",
+      meta: "Typing game with a high-score table",
+      description:
+        "Browser typing game (kous.type) where you clear words by typing them, with sound effects for cleared words, missed words and wrong keys. An Express server saves each player's best score in SQLite and the page shows a live scoreboard.",
+      tags: ["JavaScript", "HTML/CSS", "Express", "SQLite"],
+      link: "https://github.com/Kousthubshetty/kousty.pe",
       featured: false,
     },
   ],
