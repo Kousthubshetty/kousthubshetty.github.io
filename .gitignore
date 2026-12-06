@@ -39,3 +39,25 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# personal / machine files (never commit)
+.zshrc
+.bashrc
+.npmrc
+*.local
+*.local.*
+
+# claude code: keep shared project skills, ignore personal settings
+.claude/settings.local.json
+.claude/**/*.local.*
+
+# editors & os
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+
+# logs & caches
+*.log
+.turbo/
+.eslintcache
