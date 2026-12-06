@@ -25,6 +25,7 @@ Any request such as "update my portfolio", "sync my resume", "I updated LinkedIn
    - When the resume and LinkedIn disagree, keep the resume value, add the conflict to the table in `linkedin/linkedin.md`, and tell Kousthub.
 4. **Update the UI if the data needs it.** For example, a new skill needs a brand icon in `src/components/Skills.tsx`, a new certification issuer needs an icon on the About page, and a new achievement category needs a badge colour. Follow the `frontend-design` skill for any UI change.
 5. **Check:** `npx tsc --noEmit`, `npx eslint src` and `npx next build` must pass. Look at the changed pages at http://localhost:3000.
+   Then run `npm run build:single` to regenerate the single-file `index.html` (repo root) so it matches the app.
 6. **Record it:** refresh `linkedin/linkedin.md` (date and any new LinkedIn-only items), and add a line to the log below.
 7. **Report** to Kousthub what was added, what was changed, what was left alone, and any conflicts.
 

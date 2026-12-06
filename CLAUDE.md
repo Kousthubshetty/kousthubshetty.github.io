@@ -10,6 +10,10 @@ The resume and LinkedIn profile are the source of truth for this portfolio. They
 - Never remove existing skills, projects, languages, certifications or other entries unless I ask for that explicitly.
 - Keep the files in `source-of-truth/` and its update log current.
 
+# Single-file site
+
+`index.html` in the repo root is generated from the Next.js app by `npm run build:single` (`scripts/build-single-html.mjs`). Never edit it by hand. Re-run the script after any change to `src/` or `public/resume.pdf`.
+
 # UI work
 
 Invoke the `frontend-design` skill before writing any UI code.
