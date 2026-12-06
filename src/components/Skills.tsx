@@ -5,6 +5,7 @@ import { useState, type ComponentType } from "react";
 import { FiBookOpen, FiBox, FiCheckSquare, FiCloud, FiCode, FiCpu, FiDatabase, FiGitBranch, FiGrid, FiHash, FiLayers, FiServer, FiShare2, FiSmartphone, FiZap } from "react-icons/fi";
 import {
   SiBrevo,
+  SiGooglechrome,
   SiChakraui,
   SiFastapi,
   SiFirebase,
@@ -110,6 +111,8 @@ const icons: Record<string, [Icon, string]> = {
   Jira: [SiJira, "#2684FF"],
   "RAG Pipelines": [FiBookOpen, "#7FD3C0"],
   "Sentence Transformers": [SiHuggingface, "#FFD21E"],
+  "Chrome Extensions": [SiGooglechrome, "#4285F4"],
+  "OpenAI API": [FiCpu, "#10A37F"],
 };
 
 const categoryIcons: Record<string, Icon> = {

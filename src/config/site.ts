@@ -71,6 +71,7 @@ export const siteConfig = {
       "Tailwind CSS",
       "Chakra UI",
       "Vite",
+      "Chrome Extensions",
     ],
     "Backend & APIs": [
       "Node.js",
@@ -113,6 +114,7 @@ export const siteConfig = {
       "Keras",
       "RAG Pipelines",
       "Sentence Transformers",
+      "OpenAI API",
     ],
   },
 
@@ -180,6 +182,15 @@ export const siteConfig = {
       tags: ["FastAPI", "LangChain", "ChromaDB", "Claude AI", "Sentence Transformers", "Docker", "Python"],
       link: "https://github.com/Kousthubshetty/RAGEngine",
       featured: true,
+    },
+    {
+      title: "Ghostwriter",
+      meta: "Chrome extension with a phone companion",
+      description:
+        "Manifest V3 Chrome extension for coding practice: it reads the problem from sites like LeetCode and HackerRank, gets a solution from Claude or OpenAI, and types it into the page's code editor (Monaco, CodeMirror or Ace), with keyboard shortcuts, an editable preview and a cost tracker. A companion Node.js relay, Ghostbridge, pairs your phone over the local network with a QR code, so you can read the problem and write the answer on your phone instead.",
+      tags: ["Chrome Extension", "JavaScript", "Claude AI", "OpenAI API", "Node.js", "Express", "WebSockets"],
+      link: "",
+      featured: false,
     },
     {
       title: "EV Trip Planner",
